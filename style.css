@@ -1,0 +1,31 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #FFF7ED;
+}
+#button{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+
+}
+button{
+    background-color:#EA580C;
+    color: white;
+    transition: 0.6s;
+    padding: 20px;
+}
+button:hover{
+    transform: scale(1.2);
+    background-color: blue;
+}
+#display{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 100px ;
+    color: #7C2D12;
+}
